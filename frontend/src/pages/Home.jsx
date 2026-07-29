@@ -39,10 +39,10 @@ const Home = () => {
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src="https://i.ibb.co/R5K1SRt/file-00000000a81c71fa86276e6e567b56d4.png"
-            alt="Nana Ki Rasoi volunteers"
-            className="w-full h-full object-cover"
-          />
+  src={heroData.image}
+  alt="Nana Ki Rasoi volunteers"
+  className="w-full h-full object-cover"
+/>
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-transparent"></div>
         </div>
 
