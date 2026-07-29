@@ -96,7 +96,7 @@ const About = () => {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-10 md:py-28 bg-white">
+      <section className="py-5 md:py-28 bg-white">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
             <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
