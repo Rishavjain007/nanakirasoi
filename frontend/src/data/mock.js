@@ -1,4 +1,4 @@
-import Hero from "../assets/newimg/b3.png";
+import Hero from "../assets/newimg/newbanner.png";
 export const heroData = {
   title: "Meals With Dignity. Hope On Every Plate.",
   subtitle:
