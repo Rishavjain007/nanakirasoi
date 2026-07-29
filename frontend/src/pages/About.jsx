@@ -96,43 +96,51 @@ const About = () => {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-5 md:py-20 bg-white">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-12 items-center mb-20">
-            <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
-              <img
-                src={aboutData.image}
-                alt="Our mission in action"
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-              />
-            </div>
+<section className="py-5 md:py-14 bg-white">
+  <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="grid lg:grid-cols-2 gap-12 items-center mb-8 lg:mb-6">
+      {/* Left Image */}
+      <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
+        <img
+          src={aboutData.image}
+          alt="Our mission in action"
+          className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+        />
+      </div>
 
-            <div>
-              <div className="flex items-center space-x-3 mb-6">
-                <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center">
-                  <Target className="w-6 h-6 text-orange-600" />
-                </div>
-                <h2 className="text-3xl font-bold text-gray-900">
-                  Our Mission
-                </h2>
-              </div>
-              <p className="text-lg text-gray-700 leading-relaxed mb-8">
-                {aboutData.mission}
-              </p>
-
-              <div className="flex items-center space-x-3 mb-6">
-                <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center">
-                  <Eye className="w-6 h-6 text-orange-600" />
-                </div>
-                <h2 className="text-3xl font-bold text-gray-900">Our Vision</h2>
-              </div>
-              <p className="text-lg text-gray-700 leading-relaxed">
-                {aboutData.vision}
-              </p>
-            </div>
+      {/* Right Content */}
+      <div>
+        {/* Mission */}
+        <div className="flex items-center space-x-3 mb-6">
+          <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center">
+            <Target className="w-6 h-6 text-orange-600" />
           </div>
+          <h2 className="text-3xl font-bold text-gray-900">
+            Our Mission
+          </h2>
         </div>
-      </section>
+
+        <p className="text-lg text-gray-700 leading-relaxed mb-8">
+          {aboutData.mission}
+        </p>
+
+        {/* Vision */}
+        <div className="flex items-center space-x-3 mb-6">
+          <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center">
+            <Eye className="w-6 h-6 text-orange-600" />
+          </div>
+          <h2 className="text-3xl font-bold text-gray-900">
+            Our Vision
+          </h2>
+        </div>
+
+        <p className="text-lg text-gray-700 leading-relaxed">
+          {aboutData.vision}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* Core Values */}
       <section className="py-10 md:py-28 bg-white">
