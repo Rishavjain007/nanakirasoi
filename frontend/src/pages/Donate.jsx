@@ -514,7 +514,7 @@ const Donate = () => {
             </Card>
 
             {/* Project 2 */}
-            <Card className="overflow-hidden border-none shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
+            {/*<Card className="overflow-hidden border-none shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
               <div className="relative">
                 <img
                   src={amit}
@@ -551,7 +551,7 @@ const Donate = () => {
                   Goal: ₹60,000
                 </h4>
               </CardContent>
-            </Card>
+            </Card>*/}
           </div>
         </div>
       </section>
