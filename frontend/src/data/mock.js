@@ -350,7 +350,7 @@ import food1_18 from "../assets/food1/18.jpeg";
 import food1_19 from "../assets/food1/19.jpeg";
 // import food1_20 from "../assets/food1/20.jpeg";
 import food1_21 from "../assets/food1/21.jpeg";
-import food1_22 from "../assets/food1/22.jpeg";
+// import food1_22 from "../assets/food1/22.jpeg";
 
 // ===============================
 // FOOD DRIVE 04 - food2
@@ -372,6 +372,8 @@ import food2_13 from "../assets/food2/13.jpeg";
 import food2_14 from "../assets/food2/14.jpeg";
 import food2_15 from "../assets/food2/15.jpeg";
 import food2_16 from "../assets/food2/16.jpeg";
+import food2_17 from "../assets/food2/17.jpeg";
+import food2_18 from "../assets/food2/18.jpeg";
 
 // ===============================
 // FOOD DRIVE 03 - food3
@@ -397,6 +399,7 @@ import food3_14 from "../assets/food3/14.jpeg";
 import food3_15 from "../assets/food3/15.jpeg";
 import food3_16 from "../assets/food3/16.jpeg";
 import food3_17 from "../assets/food3/17.jpeg";
+import food3_18 from "../assets/food3/18.jpeg";
 
 // ===============================
 // FOOD DRIVE 02 - food4
@@ -447,34 +450,34 @@ export const galleryAlbums = [
     date: "August 2026",
     location: "Sant Nagar & Okhla",
 
-    cover: food1_1,
+    cover: food1_7,
 
     description:
       "Around 20 young performers from WeBhor Foundation, an NGO working with children in Uttarakhand, visited Delhi to showcase their talents in music, singing and dance. Nana Ki Rasoi provided meals on all three days of their visit, delivering to their accommodation in Sant Nagar and to their rehearsal and performance venue in Okhla; supporting the group as they shared what they had learned.",
 
     photos: [
-      { id: 501, url: food1_1, title: "Food Drive 05" },
-      { id: 502, url: food1_2, title: "Food Distribution" },
-      { id: 503, url: food1_3, title: "Community Support" },
-      { id: 504, url: food1_4, title: "Meal Distribution" },
-      { id: 505, url: food1_5, title: "Volunteers" },
-      { id: 506, url: food1_6, title: "Community Food Drive" },
-      { id: 507, url: food1_7, title: "Serving Meals" },
-      { id: 508, url: food1_8, title: "Food Distribution" },
-      { id: 509, url: food1_9, title: "Community Support" },
-      { id: 510, url: food1_10, title: "Meal Service" },
-      { id: 511, url: food1_11, title: "Volunteers" },
-      { id: 512, url: food1_12, title: "Food Drive" },
-      { id: 513, url: food1_13, title: "Community Service" },
-      { id: 514, url: food1_14, title: "Serving Community" },
-      { id: 515, url: food1_15, title: "Nana Ki Rasoi" },
-      { id: 516, url: food1_16, title: "Food Distribution" },
-      { id: 517, url: food1_17, title: "Community Support" },
-      { id: 518, url: food1_18, title: "Food Drive" },
-      { id: 519, url: food1_19, title: "Meal Distribution" },
+      { id: 501, url: food1_1 },
+      { id: 502, url: food1_2 },
+      { id: 503, url: food1_3 },
+      { id: 504, url: food1_4 },
+      { id: 505, url: food1_5 },
+      { id: 506, url: food1_6 },
+      { id: 507, url: food1_7 },
+      { id: 508, url: food1_8 },
+      { id: 509, url: food1_9 },
+      { id: 510, url: food1_10 },
+      { id: 511, url: food1_11 },
+      { id: 512, url: food1_12 },
+      { id: 513, url: food1_13 },
+      { id: 514, url: food1_14 },
+      { id: 515, url: food1_15 },
+      { id: 516, url: food1_16 },
+      { id: 517, url: food1_17 },
+      { id: 518, url: food1_18 },
+      { id: 519, url: food1_19 },
       // { id: 520, url: food1_20, title: "Volunteers" },
-      { id: 521, url: food1_21, title: "Community Service" },
-      { id: 522, url: food1_22, title: "Food Distribution" },
+      { id: 521, url: food1_21 },
+      // { id: 522, url: food1_22, title: "Food Distribution" },
     ],
   },
 
@@ -491,22 +494,24 @@ export const galleryAlbums = [
       "On 15 August, the NGO Anurvana, which supports children and young people from low-income communities through education, skills training and theatre, marked Independence Day with a showcase where children shared what they had learned in music and dance with their parents and other guests. Nana Ki Rasoi provided meals for 125 people, including children, parents, staff and volunteers, supporting a day of creativity and celebration.",
 
     photos: [
-      { id: 401, url: food2_1, title: "Independence Day Celebration" },
-      { id: 402, url: food2_2, title: "Food Distribution" },
-      { id: 403, url: food2_3, title: "Community Support" },
-      { id: 404, url: food2_4, title: "Meal Distribution" },
-      { id: 405, url: food2_5, title: "Children's Celebration" },
-      { id: 406, url: food2_6, title: "Food Service" },
-      { id: 407, url: food2_7, title: "Volunteers" },
-      { id: 408, url: food2_8, title: "Community Gathering" },
-      { id: 409, url: food2_9, title: "Independence Day" },
-      { id: 410, url: food2_10, title: "Meal Service" },
-      { id: 411, url: food2_11, title: "Community Support" },
-      { id: 412, url: food2_12, title: "Food Distribution" },
-      { id: 413, url: food2_13, title: "Celebration" },
-      { id: 414, url: food2_14, title: "Volunteers" },
-      { id: 415, url: food2_15, title: "Community Service" },
-      { id: 416, url: food2_16, title: "Nana Ki Rasoi" },
+      { id: 401, url: food2_1 },
+      { id: 402, url: food2_2 },
+      { id: 403, url: food2_3 },
+      { id: 404, url: food2_4 },
+      { id: 405, url: food2_5 },
+      { id: 406, url: food2_6 },
+      { id: 407, url: food2_7 },
+      { id: 408, url: food2_8 },
+      { id: 409, url: food2_9 },
+      { id: 410, url: food2_10 },
+      { id: 411, url: food2_11 },
+      { id: 412, url: food2_12 },
+      { id: 413, url: food2_13 },
+      { id: 414, url: food2_14 },
+      { id: 415, url: food2_15 },
+      { id: 416, url: food2_16 },
+      { id: 417, url: food2_17 },
+      { id: 418, url: food2_18 },
     ],
   },
 
@@ -517,29 +522,29 @@ export const galleryAlbums = [
     date: "June 2026",
     location: "Garhi (East of Kailash)",
 
-    cover: food3_1,
+    cover: food3_18,
 
     description:
-      "The Laughing Home for Disabled supports children with special needs through education, nutrition and activities that encourage learning and personal development. At the school’s request, Nana Ki Rasoi provided juice, fruit and other snacks for 55 children.",
+      "The NGO, Laughing Home for Disabled supports children with special needs through education, nutrition and activities that encourage learning and personal development. At the school’s request, Nana Ki Rasoi provided juice, fruit and other snacks for 55 children.",
 
     photos: [
-      { id: 301, url: food3_1, title: "Food Drive 03" },
-      { id: 302, url: food3_2, title: "Community Support" },
-      { id: 303, url: food3_3, title: "Children" },
-      { id: 304, url: food3_4, title: "Food Distribution" },
-      { id: 305, url: food3_5, title: "Community Service" },
-      { id: 306, url: food3_6, title: "Children's Support" },
-      { id: 307, url: food3_7, title: "Food Service" },
-      { id: 308, url: food3_8, title: "Nana Ki Rasoi" },
-      { id: 309, url: food3_9, title: "Community Support" },
-      { id: 310, url: food3_10, title: "Food Distribution" },
-      { id: 311, url: food3_11, title: "Children" },
-      { id: 312, url: food3_12, title: "Community Service" },
-      { id: 313, url: food3_13, title: "Food Drive" },
-      { id: 314, url: food3_14, title: "Meal Distribution" },
-      { id: 315, url: food3_15, title: "Community Support" },
-      { id: 316, url: food3_16, title: "Nana Ki Rasoi" },
-      { id: 317, url: food3_17, title: "Food Drive" },
+      { id: 301, url: food3_1 },
+      { id: 302, url: food3_2 },
+      { id: 303, url: food3_3 },
+      { id: 304, url: food3_4 },
+      { id: 305, url: food3_5 },
+      { id: 306, url: food3_6 },
+      { id: 307, url: food3_7 },
+      { id: 308, url: food3_8 },
+      { id: 309, url: food3_9 },
+      { id: 310, url: food3_10 },
+      { id: 311, url: food3_11 },
+      { id: 312, url: food3_12 },
+      { id: 313, url: food3_13 },
+      { id: 314, url: food3_14 },
+      { id: 315, url: food3_15 },
+      { id: 316, url: food3_16 },
+      { id: 317, url: food3_17 },
     ],
   },
 
@@ -550,29 +555,29 @@ export const galleryAlbums = [
     date: "November 2025",
     location: "Chittaranjan Park",
 
-    cover: food4_1,
+    cover: food4_16,
 
     description:
       "Nana Ki Rasoi served meals to 100 people at a marketplace in Chittaranjan Park, Delhi. People could walk up and collect a meal, reflecting our commitment to making food accessible within the community and serving everyone with dignity.",
 
     photos: [
-      { id: 201, url: food4_1, title: "Food Distribution" },
-      { id: 202, url: food4_2, title: "Community Support" },
-      { id: 203, url: food4_3, title: "Volunteers" },
-      { id: 204, url: food4_4, title: "Meal Distribution" },
-      { id: 205, url: food4_5, title: "Food Service" },
-      { id: 206, url: food4_6, title: "Community Gathering" },
-      { id: 207, url: food4_7, title: "Volunteers" },
-      { id: 208, url: food4_8, title: "Food Distribution" },
-      { id: 209, url: food4_9, title: "Community Support" },
-      { id: 210, url: food4_10, title: "Meal Service" },
-      { id: 211, url: food4_11, title: "Food Drive" },
-      { id: 212, url: food4_12, title: "Community Service" },
-      { id: 213, url: food4_13, title: "Meal Distribution" },
-      { id: 214, url: food4_14, title: "Volunteers" },
-      { id: 215, url: food4_15, title: "Community Support" },
-      { id: 216, url: food4_16, title: "Nana Ki Rasoi" },
-      { id: 217, url: food4_17, title: "Food Distribution" },
+      { id: 201, url: food4_1 },
+      { id: 202, url: food4_2 },
+      { id: 203, url: food4_3 },
+      { id: 204, url: food4_4 },
+      { id: 205, url: food4_5 },
+      { id: 206, url: food4_6 },
+      { id: 207, url: food4_7 },
+      { id: 208, url: food4_8 },
+      { id: 209, url: food4_9 },
+      { id: 210, url: food4_10 },
+      { id: 211, url: food4_11 },
+      { id: 212, url: food4_12 },
+      { id: 213, url: food4_13 },
+      { id: 214, url: food4_14 },
+      { id: 215, url: food4_15 },
+      { id: 216, url: food4_16 },
+      { id: 217, url: food4_17 },
     ],
   },
 
@@ -583,21 +588,21 @@ export const galleryAlbums = [
     date: "July 2025",
     location: "Moolchand",
 
-    cover: food5_1,
+    cover: food5_4,
 
     description:
       "Nana Ki Rasoi’s first food drive took place at a petrol pump, where we served meals to 100 people. The drive put our mission into practice, i.e. to make food accessible within the community and serve people with dignity.",
 
     photos: [
-      { id: 101, url: food5_1, title: "First Food Drive" },
-      { id: 102, url: food5_2, title: "Food Distribution" },
-      { id: 103, url: food5_3, title: "Community Support" },
-      { id: 104, url: food5_4, title: "Meal Distribution" },
-      { id: 105, url: food5_5, title: "Volunteers" },
-      { id: 106, url: food5_6, title: "Food Service" },
-      { id: 107, url: food5_7, title: "Community Service" },
-      { id: 108, url: food5_8, title: "Food Drive" },
-      { id: 109, url: food5_9, title: "Nana Ki Rasoi" },
+      { id: 101, url: food5_1 },
+      { id: 102, url: food5_2 },
+      { id: 103, url: food5_3 },
+      { id: 104, url: food5_4 },
+      { id: 105, url: food5_5 },
+      { id: 106, url: food5_6 },
+      { id: 107, url: food5_7 },
+      { id: 108, url: food5_8 },
+      { id: 109, url: food5_9 },
     ],
   },
 ];

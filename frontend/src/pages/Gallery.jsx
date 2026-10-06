@@ -353,7 +353,7 @@ const Gallery = () => {
               </div>
 
               {/* Album Description */}
-              <div className="max-w-4xl">
+              <div className="">
                 <p className="text-base md:text-lg text-gray-600 leading-8 text-justify">
                   {selectedAlbum.description}
                 </p>
