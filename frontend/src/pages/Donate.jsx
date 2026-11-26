@@ -485,11 +485,12 @@ const Donate = () => {
           <div className="grid md:grid-cols-1 gap-8">
             {/* Project 1 */}
             <Card className="overflow-hidden border-none shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
-              <div className="relative">
+              {/* FIX: Changed object-contain to object-cover and increased height slightly */}
+              <div className="relative w-full h-72 md:h-96">
                 <img
                   src={project1}
                   alt="Community Kitchen"
-                  className="w-full h-64 object-contain"
+                  className="w-full h-full object-cover object-center"
                 />
               </div>
 
@@ -515,43 +516,43 @@ const Donate = () => {
 
             {/* Project 2 */}
             {/*<Card className="overflow-hidden border-none shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-2">
-              <div className="relative">
-                <img
-                  src={amit}
-                  alt="Training Program"
-                  className="w-full h-64 object-contain"
-                />
-              </div>
+        <div className="relative w-full h-72 md:h-96">
+          <img
+            src={amit}
+            alt="Training Program"
+            className="w-full h-full object-cover object-center"
+          />
+        </div>
 
-              <CardContent className="p-8">
-                <p className="text-orange-600 font-semibold mb-2">Project 2</p>
+        <CardContent className="p-8">
+          <p className="text-orange-600 font-semibold mb-2">Project 2</p>
 
-                <h3 className="text-3xl font-bold text-gray-900 mb-5">
-                  Help Amit Become Our First Hire
-                </h3>
+          <h3 className="text-3xl font-bold text-gray-900 mb-5">
+            Help Amit Become Our First Hire
+          </h3>
 
-                <p className="text-gray-600 leading-relaxed mb-6">
-                  Amit Haldar is 30 years old and originally from Murshidabad,
-                  West Bengal. Before coming to the city, he worked as a manual
-                  labourer, and for the past three years, he has been working as
-                  a helper at a local gym.
-                </p>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            Amit Haldar is 30 years old and originally from Murshidabad,
+            West Bengal. Before coming to the city, he worked as a manual
+            labourer, and for the past three years, he has been working as
+            a helper at a local gym.
+          </p>
 
-                <p className="text-gray-600 leading-relaxed mb-6">
-                  We are raising <strong>₹60,000</strong> to support Amit’s
-                  transition into more stable employment. This will help cover
-                  his{" "}
-                  <strong>
-                    English classes, computer training, and a laptop,
-                  </strong>{" "}
-                  so that he can help run our first community kitchen in a more
-                  skilled and stable role.
-                </p>
-                <h4 className="text-2xl font-bold text-orange-600">
-                  Goal: ₹60,000
-                </h4>
-              </CardContent>
-            </Card>*/}
+          <p className="text-gray-600 leading-relaxed mb-6">
+            We are raising <strong>₹60,000</strong> to support Amit’s
+            transition into more stable employment. This will help cover
+            his{" "}
+            <strong>
+              English classes, computer training, and a laptop,
+            </strong>{" "}
+            so that he can help run our first community kitchen in a more
+            skilled and stable role.
+          </p>
+          <h4 className="text-2xl font-bold text-orange-600">
+            Goal: ₹60,000
+          </h4>
+        </CardContent>
+      </Card>*/}
           </div>
         </div>
       </section>

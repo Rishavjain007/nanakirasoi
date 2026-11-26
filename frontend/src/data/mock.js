@@ -326,6 +326,33 @@ export const contactInfo = {
 };
 
 // ===============================
+// FOOD DRIVE 06 (NEW) - food1
+// ===============================
+
+import food6_1 from "../assets/food6/1.jpeg";
+import food6_2 from "../assets/food6/2.jpeg";
+import food6_3 from "../assets/food6/3.jpeg";
+import food6_4 from "../assets/food6/4.jpeg";
+import food6_5 from "../assets/food6/5.jpeg";
+import food6_6 from "../assets/food6/6.jpeg";
+import food6_7 from "../assets/food6/7.jpeg";
+import food6_8 from "../assets/food6/8.jpeg";
+import food6_9 from "../assets/food6/9.jpeg";
+import food6_10 from "../assets/food6/10.jpeg";
+import food6_11 from "../assets/food6/11.jpeg";
+import food6_12 from "../assets/food6/12.jpeg";
+import food6_13 from "../assets/food6/13.jpeg";
+import food6_14 from "../assets/food6/14.jpeg";
+import food6_15 from "../assets/food6/15.jpeg";
+import food6_16 from "../assets/food6/16.jpeg";
+import food6_17 from "../assets/food6/17.jpeg";
+import food6_18 from "../assets/food6/18.jpeg";
+import food6_19 from "../assets/food6/19.jpeg";
+import food6_20 from "../assets/food6/20.jpeg";
+import food6_21 from "../assets/food6/21.jpeg";
+import food6_22 from "../assets/food6/22.jpeg";
+
+// ===============================
 // FOOD DRIVE 05 - food1
 // ===============================
 
@@ -443,6 +470,44 @@ import food5_9 from "../assets/food5/9.jpeg";
 // ======================================================
 
 export const galleryAlbums = [
+  // FOOD DRIVE 06 (NEWEST)
+  {
+    id: 6,
+    title: "Food Drive 06",
+    date: "Recent", // Update with the actual date
+    location: "JLN Cluster",
+
+    cover: food6_22,
+
+    description:
+      "Nana Ki Rasoi served meals to 100 people at the JLN cluster in collaboration with the Robin Hood Army, a volunteer-led organisation working to tackle hunger. The drive was funded by an individual donor in memory of a relative on their death anniversary, supporting our shared commitment to making food accessible with dignity.",
+
+    photos: [
+      { id: 601, url: food6_1 },
+      { id: 602, url: food6_2 },
+      { id: 603, url: food6_3 },
+      { id: 604, url: food6_4 },
+      { id: 605, url: food6_5 },
+      { id: 606, url: food6_6 },
+      { id: 607, url: food6_7 },
+      { id: 608, url: food6_8 },
+      { id: 609, url: food6_9 },
+      { id: 610, url: food6_10 },
+      { id: 611, url: food6_11 },
+      { id: 612, url: food6_12 },
+      { id: 613, url: food6_13 },
+      { id: 614, url: food6_14 },
+      { id: 615, url: food6_15 },
+      { id: 616, url: food6_16 },
+      { id: 617, url: food6_17 },
+      { id: 618, url: food6_18 },
+      { id: 619, url: food6_19 },
+      { id: 620, url: food6_20 },
+      { id: 621, url: food6_21 },
+      { id: 622, url: food6_22 },
+    ],
+  },
+
   // FOOD DRIVE 05
   {
     id: 5,
