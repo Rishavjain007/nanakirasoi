@@ -474,8 +474,8 @@ export const galleryAlbums = [
   {
     id: 6,
     title: "Food Drive 06",
-    date: "Recent", // Update with the actual date
-    location: "JLN Cluster",
+    date: "NOVEMBER 2026", // Update with the actual date
+    location: "JLN Cluster RHA",
 
     cover: food6_22,
 
